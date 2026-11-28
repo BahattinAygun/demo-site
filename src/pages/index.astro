@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Home" description="Vonk & Vuur (demo): advies, plaatsing en onderhoud van kachels. Fictieve onderneming.">
+  <section class="hero">
+    <div>
+      <h1>Warmte met een vonk van vakmanschap</h1>
+      <p class="hero-lead">
+        Bij Vonk &amp; Vuur helpen we je aan een kachel die past bij je woning en je gewoontes.
+        Van eerste advies tot jaarlijks onderhoud: één aanspreekpunt, gewoon in de buurt.
+      </p>
+      <div class="button-row">
+        <a class="button" href="/contact/">Maak een afspraak</a>
+        <a class="button button-secondary" href="/onderhoud/">Onderhoud plannen</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <!-- Own simple SVG drawing of a stove (placeholder image) -->
+      <svg viewBox="0 0 240 200" role="img" aria-label="Eenvoudige tekening van een kachel met vuur">
+        <rect x="108" y="0" width="24" height="46" fill="#6b625a" />
+        <rect x="60" y="44" width="120" height="120" rx="10" fill="#2b2520" />
+        <rect x="76" y="62" width="88" height="72" rx="6" fill="#3d342d" />
+        <path d="M120 74c6 14 22 20 22 40a22 22 0 0 1-44 0c0-12 7-16 9-26 3 7 5 10 9 12-2-10 1-18 4-26z" fill="#ea580c" />
+        <path d="M120 98c3 7 11 10 11 20a11 11 0 0 1-22 0c0-6 4-8 5-13 2 4 3 5 5 6-1-5 0-9 1-13z" fill="#fdba74" />
+        <rect x="70" y="164" width="12" height="24" fill="#2b2520" />
+        <rect x="158" y="164" width="12" height="24" fill="#2b2520" />
+        <rect x="30" y="188" width="180" height="6" rx="3" fill="#e7e0d6" />
+      </svg>
+    </div>
+  </section>
+
+  <section aria-labelledby="diensten">
+    <h2 id="diensten">Wat we doen</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Advies aan huis</h3>
+        <p>We komen langs, bekijken je ruimte en schoorsteen en geven eerlijk advies over hout, pellets of gas.</p>
+      </article>
+      <article class="card">
+        <h3>Plaatsing</h3>
+        <p>Onze eigen technici plaatsen je kachel netjes en veilig, inclusief rookkanaal en oplevering.</p>
+      </article>
+      <article class="card">
+        <h3>Onderhoud</h3>
+        <p>Een jaarlijkse beurt houdt je kachel zuinig en veilig. <a href="/onderhoud/">Bekijk de formules</a>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="waarom">
+    <h2 id="waarom">Waarom Vonk &amp; Vuur?</h2>
+    <ul class="checklist">
+      <li>Persoonlijk advies, geen verkooppraat</li>
+      <li>Vaste technici die je kachel kennen</li>
+      <li>Duidelijke prijzen vooraf</li>
+      <li>Showroom met kachels in werking (op afspraak)</li>
+    </ul>
+  </section>
+</BaseLayout>
