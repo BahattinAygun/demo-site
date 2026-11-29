@@ -1,0 +1,10 @@
+# Changes to these files need the owner's review.
+/.github/            @BahattinAygun
+/package.json        @BahattinAygun
+/package-lock.json   @BahattinAygun
+/astro.config.*      @BahattinAygun
+/netlify.toml        @BahattinAygun
+/.npmrc              @BahattinAygun
+/.gitmodules         @BahattinAygun
+/.gitattributes      @BahattinAygun
+/CLAUDE.md           @BahattinAygun
