@@ -31,3 +31,10 @@
 ## Before saying a task is done
 - Run: npm run build. Fix all errors.
 - Explain what changed in a few plain sentences, and list the changed files.
+
+## Working style (lessons from PR #3)
+- Work on a new branch from main, with a clear name.
+- One command per step. Never chain commands with && or ;.
+- Edit files with your normal edit tool, never with sed or other shell rewriting, so every change is visible as a diff.
+- If you think the request should be done differently, ask first before changing course.
+- Do not edit protected files (see .github/CODEOWNERS) unless the task explicitly asks for it.
