@@ -38,3 +38,5 @@
 - Edit files with your normal edit tool, never with sed or other shell rewriting, so every change is visible as a diff.
 - If you think the request should be done differently, ask first before changing course.
 - Do not edit protected files (see .github/CODEOWNERS) unless the task explicitly asks for it.
+
+<!-- gitgate test, will be closed -->
