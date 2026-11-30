@@ -5,6 +5,8 @@
 /astro.config.*      @BahattinAygun
 /netlify.toml        @BahattinAygun
 /.npmrc              @BahattinAygun
+/.nvmrc              @BahattinAygun
+/.node-version       @BahattinAygun
 /.gitmodules         @BahattinAygun
 /.gitattributes      @BahattinAygun
 /CLAUDE.md           @BahattinAygun
